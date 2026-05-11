@@ -31,6 +31,7 @@ const int dir4Pin = 8; const int pwm4Pin = 9; // M4: Belakang Kanan
 #define DEPAN HIGH
 #define BELAKANG LOW
 printf("SDP2");
+printf("NURIN QISTINA");
 
 // ==========================================
 // 2. PEMBOLEHUBAH
